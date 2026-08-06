@@ -1,4 +1,4 @@
-# Customer Lifetime Value Analysis using Machine Learning
+#📊 Customer Lifetime Value Analysis using Machine Learning
 
 ## Project Overview
 
@@ -7,6 +7,13 @@ This project predicts customer segments using RFM (Recency, Frequency and Moneta
 The project is developed using Python and deployed using Streamlit.
 
 ---
+## 🚀 Live Demo
+
+https://customer-clv-analysis.streamlit.app/
+
+## 📂 GitHub Repository
+
+https://github.com/yaduvanshisatyamahir-jpg/customer-segmentation-dashboard
 
 ## Dataset
 
