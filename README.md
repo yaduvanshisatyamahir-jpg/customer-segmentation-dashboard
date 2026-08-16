@@ -13,7 +13,7 @@ https://customer-clv-analysis.streamlit.app/
 
 ## 📂 GitHub Repository
 
-https://github.com/yaduvanshisatyamahir-jpg/customer-segmentation-dashboard
+https://github.com/satyamyadav06/customer-segmentation-dashboard
 
 ## Dataset
 
